@@ -10,19 +10,24 @@
       "ages": "Ages 3 to 8",
       "android": "Android 7.0+",
       "latest": {
-        "version": "4.1",
+        "version": "4.2",
         "date": "December 2026",
         "size": "35.6 MB",
-        "apk": "downloads/LittleLearners-v4.1.apk",
-        "mirror": "https://gofile.io/d/kFtd4Tw6",
+        "apk": "downloads/LittleLearners-v4.2.apk",
+        "mirror": "https://gofile.io/d/0SEosnRz",
         "notes": [
+          "Ab update apne aap — app khud naya version laa dega, dobara install nahi karna",
+          "Asli ads (bacche-friendly) shuru",
           "4 nayi rhymes with animation: Little Lion, Hathi Dada, Dance Along 1 & 2",
-          "Rhymes ka blank screen fix — ab sab gaane khulte hain",
-          "Galat tap par Tito batata hai kya chuna (English + Hindi)",
-          "Har level ke baad Next button"
+          "Rhymes ka blank screen fix"
         ]
       },
       "older": [
+        {
+          "version": "4.1",
+          "date": "December 2026",
+          "apk": "downloads/LittleLearners-v4.1.apk"
+        },
         {
           "version": "2.3.2",
           "date": "December 2026",
