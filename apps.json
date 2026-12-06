@@ -10,17 +10,25 @@
       "ages": "Ages 3 to 8",
       "android": "Android 7.0+",
       "latest": {
-        "version": "2.3.2",
+        "version": "4.1",
         "date": "December 2026",
-        "size": "24.3 MB",
-        "apk": "downloads/LittleLearners-v2.3.2.apk",
+        "size": "35.6 MB",
+        "apk": "downloads/LittleLearners-v4.1.apk",
+        "mirror": "https://gofile.io/d/kFtd4Tw6",
         "notes": [
-          "Daily goals aur missions",
-          "Tito ke saath nayi learning path",
-          "Bug fixes aur smooth performance"
+          "4 nayi rhymes with animation: Little Lion, Hathi Dada, Dance Along 1 & 2",
+          "Rhymes ka blank screen fix — ab sab gaane khulte hain",
+          "Galat tap par Tito batata hai kya chuna (English + Hindi)",
+          "Har level ke baad Next button"
         ]
       },
-      "older": [],
+      "older": [
+        {
+          "version": "2.3.2",
+          "date": "December 2026",
+          "apk": "downloads/LittleLearners-v2.3.2.apk"
+        }
+      ],
       "features": [
         {
           "icon": "🔤",
