@@ -1,0 +1,54 @@
+{
+  "developer": "Alok Vishwakarma",
+  "site_title": "Alok's Apps",
+  "apps": [
+    {
+      "id": "little-learners",
+      "name": "Little Learners",
+      "tagline": "Tito ke saath khel khel mein seekho! English, हिंदी, Maths, Puzzle, Draw aur Rhymes.",
+      "icon": "assets/icon.png",
+      "ages": "Ages 3 to 8",
+      "android": "Android 7.0+",
+      "latest": {
+        "version": "2.3.2",
+        "date": "December 2026",
+        "size": "24.3 MB",
+        "apk": "downloads/LittleLearners-v2.3.2.apk",
+        "notes": [
+          "Daily goals aur missions",
+          "Tito ke saath nayi learning path",
+          "Bug fixes aur smooth performance"
+        ]
+      },
+      "older": [],
+      "features": [
+        {
+          "icon": "🔤",
+          "title": "English & हिंदी",
+          "text": "Letters A to Z aur अ से ज्ञ, maze jaisi path par."
+        },
+        {
+          "icon": "🧮",
+          "title": "Maths & Puzzles",
+          "text": "Ginti, jodna aur dimaag tez karne wale games."
+        },
+        {
+          "icon": "🎵",
+          "title": "Rhymes & Draw",
+          "text": "Gaane gao, rang bharo, creativity badhao."
+        },
+        {
+          "icon": "🔒",
+          "title": "Parents Zone",
+          "text": "Daily goal, reminder aur learning days parents set karte hain."
+        }
+      ],
+      "screenshots": [
+        "assets/screen1.jpg",
+        "assets/screen2.jpg",
+        "assets/screen3.jpg",
+        "assets/screen4.jpg"
+      ]
+    }
+  ]
+}
