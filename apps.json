@@ -1,11 +1,11 @@
 {
   "developer": "Alok Vishwakarma",
-  "site_title": "Alok's Apps",
+  "site_title": "Little Learners",
   "apps": [
     {
       "id": "little-learners",
       "name": "Little Learners",
-      "tagline": "Tito ke saath khel khel mein seekho! English, हिंदी, Maths, Puzzle, Draw aur Rhymes.",
+      "tagline": "Play and learn with Tito! English, Hindi, Maths, Puzzles, Drawing and Rhymes.",
       "icon": "assets/icon.png",
       "ages": "Ages 3 to 8",
       "android": "Android 7.0+",
@@ -16,10 +16,10 @@
         "apk": "downloads/LittleLearners-v4.2.apk",
         "mirror": "https://gofile.io/d/0SEosnRz",
         "notes": [
-          "Ab update apne aap — app khud naya version laa dega, dobara install nahi karna",
-          "Asli ads (bacche-friendly) shuru",
-          "4 nayi rhymes with animation: Little Lion, Hathi Dada, Dance Along 1 & 2",
-          "Rhymes ka blank screen fix"
+          "Auto-updates built in — new versions arrive on their own, no reinstall needed",
+          "Real kid-friendly ads begin",
+          "4 new animated rhymes: Little Lion, Hathi Dada, Dance Along 1 & 2",
+          "Blank-screen fix in Rhymes"
         ]
       },
       "older": [
@@ -36,24 +36,24 @@
       ],
       "features": [
         {
-          "icon": "🔤",
-          "title": "English & हिंदी",
-          "text": "Letters A to Z aur अ से ज्ञ, maze jaisi path par."
+          "icon": "",
+          "title": "English & Hindi",
+          "text": "Letters A to Z and अ to ज्ञ, along fun maze paths."
         },
         {
-          "icon": "🧮",
+          "icon": "",
           "title": "Maths & Puzzles",
-          "text": "Ginti, jodna aur dimaag tez karne wale games."
+          "text": "Counting, addition and brain-boosting games."
         },
         {
-          "icon": "🎵",
-          "title": "Rhymes & Draw",
-          "text": "Gaane gao, rang bharo, creativity badhao."
+          "icon": "",
+          "title": "Rhymes & Drawing",
+          "text": "Sing along, colour in, grow creativity."
         },
         {
-          "icon": "🔒",
+          "icon": "",
           "title": "Parents Zone",
-          "text": "Daily goal, reminder aur learning days parents set karte hain."
+          "text": "Daily goals, reminders and learning days, set by parents."
         }
       ],
       "screenshots": [

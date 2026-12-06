@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Updates - Little Learners</title>
+<meta name="description" content="Latest updates, changelog and older versions of Little Learners.">
+<meta name="theme-color" content="#ff9f1c">
+<link rel="icon" href="assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<script src="js/common.js"></script>
+<script>LL.nav('updates.html');</script>
+
+<section style="padding-top:40px"><div class="wrap">
+  <h2>Updates &amp; Versions</h2>
+  <p class="sub">Every update brings something new. The app updates itself, so new versions arrive on their own.</p>
+  <div class="two">
+    <div class="card vcard" id="latest"></div>
+    <div>
+      <div class="card" style="margin-bottom:20px"><h3 style="font-size:22px;margin-bottom:12px">How to install</h3>
+        <ol class="steps">
+          <li>Tap "Download APK".</li>
+          <li>Open the file once it finishes downloading.</li>
+          <li>If your phone asks, allow "Install from this source".</li>
+          <li>Tap Install and start learning with Tito!</li>
+        </ol></div>
+      <div class="card"><h3 style="font-size:22px;margin-bottom:12px">Older versions</h3><div id="older"></div></div>
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="wrap" id="foot"></div></footer>
+<script>
+LL.load(function (d, app, L, ok) {
+  document.getElementById('latest').innerHTML =
+    '<h3>Version ' + L.version + ' <span style="font-size:13px;color:#2e9e4f;font-family:Nunito;font-weight:800">&middot; LATEST</span></h3>' +
+    '<div class="vd">' + L.date + (L.size ? ' &middot; ' + L.size : '') + '</div>' +
+    '<ul class="notes">' + L.notes.map(function (n) { return '<li>' + n + '</li>'; }).join('') + '</ul>' +
+    '<div style="margin-top:16px"><a class="btn sm' + (ok ? '' : ' off') + '" href="' + (ok ? L.apk : '#') + '"' + (ok ? ' download' : '') + '>&#11015; Download APK</a></div>' +
+    (L.mirror ? '<a class="mirror" href="' + L.mirror + '">Download not working? Try the mirror link &rarr;</a>' : '');
+  document.getElementById('older').innerHTML = (app.older && app.older.length)
+    ? app.older.map(function (o) {
+        return '<a class="vrow" href="' + o.apk + '"><span class="vb">v' + o.version + '</span><span>Download</span><span class="vm">' + o.date + '</span></a>';
+      }).join('')
+    : '<p style="font-weight:700;color:#7a6248">No older versions.</p>';
+});
+</script>
+</body>
+</html>

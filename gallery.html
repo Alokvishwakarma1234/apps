@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gallery - Little Learners</title>
+<meta name="description" content="Real screenshots from the Little Learners app.">
+<meta name="theme-color" content="#ff9f1c">
+<link rel="icon" href="assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<script src="js/common.js"></script>
+<script>LL.nav('gallery.html');</script>
+
+<section class="gal-sec" style="padding-top:40px;min-height:70vh"><div class="wrap">
+  <h2>A peek inside the app</h2>
+  <p class="sub">Real screenshots &mdash; what you see is exactly what you get.</p>
+  <div class="ggrid" id="gal"></div>
+  <div style="text-align:center;margin-top:36px">
+    <a class="btn sm" data-dl href="#">&#11015; Download APK</a>
+  </div>
+</div></section>
+
+<footer><div class="wrap" id="foot"></div></footer>
+<script>
+LL.load(function (d, app, L) {
+  document.getElementById('gal').innerHTML = app.screenshots.map(function (s) {
+    return '<figure><img loading="lazy" src="' + s + '" alt="' + app.name + ' screenshot"></figure>';
+  }).join('');
+});
+</script>
+</body>
+</html>
