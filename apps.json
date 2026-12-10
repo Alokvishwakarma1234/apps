@@ -64,23 +64,24 @@
       ]
     },
     {
-      "id": "convert",
-      "name": "Convert",
-      "tagline": "Offline file converter for Android. Images, PDF pages, video frames and audio, all on the phone.",
-      "icon": "assets/convert/icon.png",
+      "id": "anyfile",
+      "name": "Anyfile",
+      "tagline": "Any file, any format. Offline conversions for images, PDF, video frames and audio, on the phone.",
+      "icon": "assets/anyfile/icon.png",
       "ages": "Everyone",
       "android": "Android 7.0+",
       "latest": {
         "version": "1.0",
         "date": "December 2026",
         "size": "4.9 MB",
-        "apk": "downloads/Convert-v1.0.apk",
+        "apk": "downloads/Anyfile-v1.0.apk",
         "notes": [
           "First build: images to JPG, PNG, WEBP and PDF",
           "PDF pages to JPG, PNG or a ZIP",
           "Video frames at 1, 2, 5 or 10 fps, plus the sound track as M4A or WAV",
           "TXT, MD, CSV and JSON to PDF, and CSV to JSON",
-          "Transcript is coming in the next build"
+          "Free plan: 5 conversions a day. Pro: unlimited, no banner",
+          "Transcript comes in the next build"
         ]
       },
       "older": [],
@@ -107,10 +108,10 @@
         }
       ],
       "screenshots": [
-        "assets/convert/s1.jpg",
-        "assets/convert/s2.jpg",
-        "assets/convert/s3.jpg",
-        "assets/convert/s4.jpg"
+        "assets/anyfile/s1.jpg",
+        "assets/anyfile/s2.jpg",
+        "assets/anyfile/s3.jpg",
+        "assets/anyfile/s4.jpg"
       ]
     }
   ]

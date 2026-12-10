@@ -27,7 +27,7 @@ window.LL = (function () {
     f.innerHTML =
       '<div><div class="fm"><img src="assets/icon.png" alt=""><b>' + app.name + '</b></div>' +
       '<p style="opacity:.8;font-weight:600;max-width:320px">' + app.tagline + '</p></div>' +
-      '<div><b>Pages</b><a href="index.html">Home</a><a href="gallery.html">Gallery</a><a href="updates.html">Updates</a><a href="about.html">About</a><a href="convert.html">Convert - other app</a></div>' +
+      '<div><b>Pages</b><a href="index.html">Home</a><a href="gallery.html">Gallery</a><a href="updates.html">Updates</a><a href="about.html">About</a><a href="anyfile.html">Anyfile - other app</a></div>' +
       '<div><b>Download</b><a href="' + (ok ? L.apk : '#') + '">Latest APK (v' + L.version + ')</a>' +
       (L.mirror ? '<a href="' + L.mirror + '">Mirror link</a>' : '') +
       '<a href="updates.html">Older versions</a></div>' +
